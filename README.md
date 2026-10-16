@@ -1,3 +1,7 @@
+If you're wondering who made the art I'm currently using then - Credits goes to this artist because I am currently using their art as my profile picture! Go check em' out. </br>
+
+[OrangeAIRLINE on Pintrest](https://id.pinterest.com/OrangeAIRLINE)
+
 --- 
 <img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/8f1f54a9-7f98-4346-8be8-0b4df6cee30c" />
 
